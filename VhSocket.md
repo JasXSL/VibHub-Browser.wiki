@@ -1,4 +1,4 @@
-This is the default export. You can import it like `import VhLib from https://vibhub.io/cdn/vh-socket.js`
+This is the default export. You can import it like `import VhLib from 'https://vibhub.io/cdn/vh-socket.js';`
 The point of this script is to be extended, such as: `class App extends VhLib{}`
 Then you override some of the methods by defining them in your extended class. See Overridable Methods below.
 
