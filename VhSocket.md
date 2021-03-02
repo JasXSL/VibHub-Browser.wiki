@@ -20,8 +20,8 @@ These are methods you want to redefine in the extending class.
 
 | Method | Args | Description |
 | --- | --- | --- |
-| onDeviceOnline | string deviceID, string socketID | A device has come online. |
-| onDeviceOffline | string deviceID, string socketID | A device has gone offline. |
+| onDeviceOnline | VhDevice device | A device has come online. |
+| onDeviceOffline | VhDevice device | A device has gone offline. Note that this device may be a new empty VhDevice with only id set on it. |
 | onCustomMessage | string deviceID, string socketID, var data | A custom message has been received (modified VibHubs only) |
 | onTick |  | Raised before a new frame is triggered (based on FPS set in constructor). |
 
